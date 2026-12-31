@@ -1,0 +1,2 @@
+# LineageOS-23.2-GAPPS-GSI-UNOFFICIAL-for-Pixel-3a-XL-bonito-
+!!WARNING!! I AM NOT RESPONSIBLE FOR ANY HARD OR SOFT BRICKS! This build contains the dtbo img, boot img &amp; vbmeta img for Pixel 3a XL (bonito) as well as a LineageOS 23.2 GAPPS GSI labelled 'Lineage-small', if device enters fastboot by itself flash, 'magisk_patched-31100_zf9OU' boot img and activate magisk, this GSI has been tested and and it works
